@@ -170,7 +170,7 @@ flowchart LR
 - **Why:** it teaches delivery guarantees.
 - **Steps:** 1) Producers add messages. 2) Consumers take and acknowledge them. 3) Unacknowledged messages come back. 4) After N tries, send to a dead-letter queue.
 - **Done when:** a crashing consumer never loses a message.
-- **In my repos:** the `queue` module in [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf).
+- **In my repos:** the `queue` module in [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules).
 
 ### 7. Load balancer 🟡
 

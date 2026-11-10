@@ -58,9 +58,9 @@ The lists come from public social media posts and short guides that I saved over
 ## How this connects to my other repos
 
 - [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture): the decisions behind a platform and a system-design track.
-- [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf): reusable Terraform modules.
+- [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules): reusable Terraform modules.
 - [infra-live](https://github.com/guhasourav1990-art/infra-live): how a product team uses those modules.
-- [Sourabh_gitops](https://github.com/guhasourav1990-art/Sourabh_gitops): how applications are delivered.
+- [gitops-apps](https://github.com/guhasourav1990-art/gitops-apps): how applications are delivered.
 
 Projects on these lists that are already built in those repos say so. Everything else is a plan, marked 🎯, until it exists.
 

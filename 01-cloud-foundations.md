@@ -28,7 +28,7 @@ flowchart LR
 - **Steps:** 1) Make a network with two subnets. 2) Add firewall rules: the web layer can talk to the database, the internet cannot. 3) Add a managed jump point (Azure Bastion, or AWS Systems Manager Session Manager). 4) Try to reach the database from outside and watch it fail.
 - **You learn:** subnets, firewall rules, least access.
 - **Done when:** you can log in to a private machine, and the internet cannot reach it.
-- **In my repos:** the `network` module in [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf).
+- **In my repos:** the `network` module in [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules).
 
 ## 2. Backup and disaster recovery to a second region 🟡
 
@@ -163,7 +163,7 @@ flowchart LR
 - **Steps:** 1) Use single sign-on, not individual passwords. 2) Create roles: reader, deployer, admin. 3) Make admin access temporary (just-in-time), with approval. 4) Turn on logs of who did what.
 - **You learn:** roles, least privilege, temporary access, audit trails.
 - **Done when:** nobody has permanent admin, and you can show who changed what.
-- **In my repos:** the `identity-federation` module in [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf).
+- **In my repos:** the `identity-federation` module in [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules).
 
 ## 9. A production-style Kubernetes cluster 🔴
 
@@ -182,7 +182,7 @@ flowchart LR
 - **Steps:** 1) Create a private cluster from code. 2) Add a few worker nodes. 3) Deploy an app with GitOps (ArgoCD). 4) Add resource limits and network rules. 5) Practise upgrading it.
 - **You learn:** cluster design, GitOps, safe defaults.
 - **Done when:** a push to Git changes the running app, with no one touching the cluster.
-- **In my repos:** the `kubernetes-cluster` module in [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf) and [Sourabh_gitops](https://github.com/guhasourav1990-art/Sourabh_gitops).
+- **In my repos:** the `kubernetes-cluster` module in [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules) and [gitops-apps](https://github.com/guhasourav1990-art/gitops-apps).
 
 ## 10. Hub-and-spoke network 🔴
 

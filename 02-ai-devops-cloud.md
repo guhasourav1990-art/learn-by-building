@@ -98,7 +98,7 @@ flowchart LR
 - **Steps:** 1) Run a scanner (like checkov) on some Terraform. 2) For each finding, ask a model to explain the risk in one sentence and propose a minimal patch. 3) Open the patch as a pull request. 4) A person reviews it.
 - **You learn:** common cloud risks, writing safe fixes.
 - **Done when:** a pull request fixes a real finding and the scan goes green.
-- **In my repos:** the scan results in [Sourabh_tf](https://github.com/guhasourav1990-art/Sourabh_tf).
+- **In my repos:** the scan results in [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules).
 
 ---
 
