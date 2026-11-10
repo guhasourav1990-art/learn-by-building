@@ -1,6 +1,8 @@
 # Learn by building
 
-A simple, plain-language guide to **35 projects** that teach cloud, platform engineering, AI infrastructure and system design. Each project says what you build, why it matters, the steps, and how you know you are done.
+A simple, plain-language guide to **55 projects** that teach cloud, platform engineering, AI infrastructure and system design. Each project has a **diagram**, and says what you build, why it matters, the steps, and how you know you are done.
+
+The lists run from first steps to **industry-grade patterns** (lists 6 and 7) that large companies rely on. Come back to those when you want a reference for real design reviews at work. They teach patterns, not any company's internal design.
 
 The best way to learn this work is to build small real things. This repo is the list, with the "why" explained in the simplest way I can.
 
@@ -20,7 +22,9 @@ Each project has a level:
 | 🟡 Intermediate | A weekend. You know the basics |
 | 🔴 Advanced | Several weekends. You have built similar things before |
 
-## The five lists
+## The seven lists
+
+**Foundations (learn the building blocks)**
 
 | List | Projects | Best for |
 |---|---|---|
@@ -29,6 +33,15 @@ Each project has a level:
 | [3. AI infrastructure](03-ai-infrastructure.md) | 5 | Running AI models in production |
 | [4. System design](04-system-design.md) | 10 + 27 concepts | Thinking about big systems and passing design interviews |
 | [5. AI agents and Claude](05-ai-agents-and-claude.md) | 5 | Building useful things with AI assistants |
+
+**Industry-grade (niche patterns for real systems)**
+
+| List | Projects | Best for |
+|---|---|---|
+| [6. Industry system design](06-industry-system-design.md) | 12 | Outbox, ledger, cells, sagas, safe migrations, progressive delivery and more |
+| [7. Industry AI infrastructure](07-industry-ai-infrastructure.md) | 8 | LLM gateway, GPU fair-share, prefix-aware routing, safe model rollout, agent guardrails |
+
+Lists 1-3 and 5 come from public posts, rewritten in my own words. Lists 4, 6 and 7 are my own selection.
 
 ## A suggested order if you are not sure where to start
 
@@ -40,7 +53,7 @@ Each project has a level:
 
 ## Where the ideas came from
 
-The lists come from public social media posts and short guides that I saved over time. I rewrote every project in my own words and added the explanations, steps and "done when" checks. List 4's ten projects and the 27 concepts are my own selection, based on the same theme. Nothing here is copied, and no company's internal work is used.
+The lists come from public social media posts and short guides that I saved over time. I rewrote every project in my own words and added the explanations, steps and "done when" checks. List 4's ten projects and 27 concepts, and all of lists 6 and 7, are my own selection of well-known industry patterns. Nothing here is copied, and no company's internal work is used.
 
 ## How this connects to my other repos
 
