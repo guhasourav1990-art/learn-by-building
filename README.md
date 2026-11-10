@@ -55,6 +55,10 @@ Lists 1-3 and 5 come from public posts, rewritten in my own words. Lists 4, 6 an
 
 The lists come from public social media posts and short guides that I saved over time. I rewrote every project in my own words and added the explanations, steps and "done when" checks. List 4's ten projects and 27 concepts, and all of lists 6 and 7, are my own selection of well-known industry patterns. Nothing here is copied, and no company's internal work is used.
 
+## Going deeper
+
+These lists are the beginner-friendly versions. For in-depth guides with the problem solved, architecture diagrams, build phases and failure modes, see [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects) (AI infrastructure and AIDLC) and the [platform-as-a-product map](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/platform-as-a-product.md).
+
 ## How this connects to my other repos
 
 - [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture): the decisions behind a platform and a system-design track.
