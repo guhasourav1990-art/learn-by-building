@@ -272,7 +272,7 @@ flowchart TD
 ## 12. Multi-region active-active data 🔴
 
 ```mermaid
-flowchart LR
+flowchart TD
   U1["Users near Region A"] --> RA[("Region A database")]
   U2["Users near Region B"] --> RB[("Region B database")]
   RA <-->|"replication, with delay"| RB

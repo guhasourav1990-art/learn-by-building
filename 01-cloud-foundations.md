@@ -188,9 +188,8 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  SA["Spoke A: team 1"] --> HUB
-  SB["Spoke B: team 2"] --> HUB
-  HUB["Hub: firewall and shared services"]
+  SA["Spoke A: team 1"] <--> HUB["Hub: firewall and shared services"]
+  HUB <--> SB["Spoke B: team 2"]
   SA -.-x|"no direct path"| SB
 ```
 
