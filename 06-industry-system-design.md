@@ -267,7 +267,7 @@ flowchart TD
 - **Production-grade adds:** safety limits, automatic abort, scheduled runs in a safe environment, a written record of every finding.
 - **Failures to demonstrate:** a "safe" test that causes a real outage (hence the abort rule); a retry storm made worse by your own client settings.
 - **Ask of your own system:** when did we last prove our failover works, and what did we learn?
-- **In my repos:** pairs with [design 01, multi-region failover](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/system-design/01-multi-region-failover.md).
+- **In my repos:** pairs with [design 01, multi-region failover](https://github.com/guhasourav1990-art/system-design/blob/main/01-multi-region-failover.md).
 
 ## 12. Multi-region active-active data 🔴
 

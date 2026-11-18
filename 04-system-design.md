@@ -246,4 +246,4 @@ flowchart LR
 
 ## How to practise "design out loud"
 
-For any design question, say these six things in order: **requirements, numbers, simple design, trade-offs, what fails, what you would revisit.** My worked examples follow this shape in [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture/tree/main/docs/system-design).
+For any design question, say these six things in order: **requirements, numbers, simple design, trade-offs, what fails, what you would revisit.** My worked examples follow this shape in [system-design](https://github.com/guhasourav1990-art/system-design).

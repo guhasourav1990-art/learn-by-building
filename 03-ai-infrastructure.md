@@ -52,7 +52,7 @@ flowchart LR
 - **Steps:** 1) Start a local Kubernetes cluster (kind). 2) Install a serving engine such as vLLM (or Ollama as a stand-in). 3) Deploy it with Helm, with two replicas. 4) Send traffic and watch speed and errors. 5) Write down how many tokens per second you get.
 - **You learn:** serving engines, replicas, routing, the KV cache, measuring speed.
 - **Done when:** you have a table: requests per second, time to first token, tokens per second.
-- **In my repos:** planned as `llm-serving-on-k8s` in the [roadmap](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/roadmap/projects.md).
+- **In my repos:** planned as `llm-serving-on-k8s`; not built yet.
 
 ## 3. DevOps and AIOps together 🟡
 

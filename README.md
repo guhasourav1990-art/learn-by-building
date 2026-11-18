@@ -63,11 +63,11 @@ The lists come from public social media posts and short guides that I saved over
 
 ## Going deeper
 
-These lists are the beginner-friendly versions. For in-depth guides with the problem solved, architecture diagrams, build phases and failure modes, see [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects) (AI infrastructure and AIDLC) and the [platform-as-a-product map](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/platform-as-a-product.md).
+These lists are the beginner-friendly versions. For in-depth guides with the problem solved, architecture diagrams, build phases and failure modes, see the worked designs in [system-design](https://github.com/guhasourav1990-art/system-design), and the [AIDLC explainer](08-aidlc-explained.md).
 
 ## How this connects to my other repos
 
-- [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture): the decisions behind a platform and a system-design track.
+- [system-design](https://github.com/guhasourav1990-art/system-design): worked designs with requirements, numbers, trade-offs and failure modes.
 - [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules): reusable Terraform modules.
 - [infra-live](https://github.com/guhasourav1990-art/infra-live): how a product team uses those modules.
 - [gitops-apps](https://github.com/guhasourav1990-art/gitops-apps): how applications are delivered.

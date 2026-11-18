@@ -88,8 +88,7 @@ Infrastructure mistakes are expensive: an open network rule, a deleted database,
 
 ## Going deeper
 
-- In-depth build guides for AI infrastructure and AIDLC: [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects).
-- The decision record behind "AI works only through the pull request path": [platform-architecture](https://github.com/guhasourav1990-art/platform-architecture).
+- Worked designs, including an LLM gateway and a rate limiter: [system-design](https://github.com/guhasourav1990-art/system-design).
 
 ## Honest status
 

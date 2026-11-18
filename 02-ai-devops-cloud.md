@@ -79,7 +79,6 @@ flowchart LR
 - **Steps:** 1) Get a cost report (a sample file is fine). 2) Group by service and tag. 3) Ask a model for ranked savings ideas, with the numbers behind each. 4) Check each idea by hand.
 - **You learn:** cost data, tagging, why you verify AI suggestions.
 - **Done when:** the top three suggestions are real and you can prove the saving.
-- **In my repos:** [measure idle capacity, then consolidate](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/03-multi-account-ai-platform-aws/layers/05-finops/adr/0002-measure-then-consolidate-capacity.md).
 
 ## 5. AI security finding explainer 🟡
 

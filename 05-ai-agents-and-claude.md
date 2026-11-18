@@ -38,7 +38,7 @@ flowchart LR
 - **Steps:** 1) Write what the project is for. 2) Write the folder map. 3) Write five rules ("tests before merge", "no secrets in code"). 4) Keep a short task list. 5) Ask an assistant to add a small feature and see if it follows the rules.
 - **You learn:** how context shapes AI output.
 - **Done when:** the assistant follows your rules on a new task without being reminded.
-- **In my repos:** this is the first item on the [roadmap](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/roadmap/projects.md).
+- **In my repos:** planned; not built yet.
 
 ## 3. A code review helper 🟡
 

@@ -50,7 +50,7 @@ flowchart LR
 - **Steps:** 1) Pick a simple app with a database. 2) Copy backups to another region. 3) Write the restore steps. 4) Delete the app in a test account and restore it from the backup. 5) Time how long it took.
 - **You learn:** RTO (how fast you recover), RPO (how much data you can lose), and why testing matters.
 - **Done when:** you restored the app in the second region and wrote down the time.
-- **In my repos:** [design 01, multi-region failover](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/system-design/01-multi-region-failover.md).
+- **In my repos:** [design 01, multi-region failover](https://github.com/guhasourav1990-art/system-design/blob/main/01-multi-region-failover.md).
 
 ## 3. Web app that survives a zone going down 🟡
 
@@ -125,7 +125,6 @@ flowchart TD
 - **Steps:** 1) Make separate accounts for security, shared tools and workloads. 2) Turn on central logging. 3) Add rules (no public storage, required tags). 4) Make new accounts come out the same, from code.
 - **You learn:** multi-account design, guardrails, standardisation.
 - **Done when:** a new account is created from code and already follows the rules.
-- **In my repos:** the [decision map](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/decisions/README.md).
 
 ## 7. Monitoring and cost control 🟡
 
@@ -199,7 +198,6 @@ flowchart LR
 - **Steps:** 1) Make a hub with a firewall. 2) Make two spokes. 3) Connect them and send traffic through the hub. 4) Prove the spokes cannot talk to each other directly.
 - **You learn:** network design, routing, isolation.
 - **Done when:** traffic between spokes only works through the hub.
-- **In my repos:** [hub-and-spoke decision](https://github.com/guhasourav1990-art/platform-architecture/blob/main/docs/01-greenfield-aks-platform-azure/adr/0001-hub-spoke-topology.md).
 
 ---
 
