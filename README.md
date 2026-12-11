@@ -74,6 +74,19 @@ These lists are the beginner-friendly versions. For in-depth guides with the pro
 
 Projects on these lists that are already built in those repos say so. Everything else is a plan, marked 🎯, until it exists.
 
+## Where I have built or designed these
+
+Status words mean what they say: **written** (the files exist), **ran in CI** (a pipeline checks them on every change, with a mocked cloud where cloud is involved), **designed** (a worked design, not code). Nothing below is claimed as deployed to a real cloud account.
+
+| Project on these lists | Where | Status |
+|---|---|---|
+| List 1, project 5: Terraform pipeline | [terraform-modules](https://github.com/guhasourav1990-art/terraform-modules), [platform-workflows](https://github.com/guhasourav1990-art/platform-workflows) | Module tests ran in CI; reusable plan and apply workflows written |
+| List 1, project 6: Landing zone | [aws-landing-zone](https://github.com/guhasourav1990-art/aws-landing-zone) | Ran in CI (validate, mocked tests, checkov) |
+| List 1, project 9: Production-style Kubernetes cluster | [terraform-modules: kubernetes-cluster](https://github.com/guhasourav1990-art/terraform-modules/tree/main/modules/aws/kubernetes-cluster), [infra-live](https://github.com/guhasourav1990-art/infra-live) | Module ran in CI with mocked tests |
+| List 6, project 6: Progressive delivery | [argocd-platform](https://github.com/guhasourav1990-art/argocd-platform) (Argo Rollouts add-on), [gitops-apps](https://github.com/guhasourav1990-art/gitops-apps) | Rendered and scanned in CI; not run on a live cluster |
+| List 6, project 7: Distributed rate limiter | [system-design: design 02](https://github.com/guhasourav1990-art/system-design/blob/main/02-rate-limiter.md) | Designed |
+| List 7, project 1: LLM gateway | [system-design: design 03](https://github.com/guhasourav1990-art/system-design/blob/main/03-llm-inference-gateway.md), [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects) | Designed |
+
 ## Honest status
 
-All projects here are **🎯 plans to learn from**. None is claimed as finished work. When I build one, it gets its own repo and this page links to it.
+Everything not in the table above is a **🎯 plan to learn from**, not finished work. When I build one, this page links to it with its status word.
