@@ -85,7 +85,7 @@ Status words mean what they say: **written** (the files exist), **ran in CI** (a
 | List 1, project 9: Production-style Kubernetes cluster | [terraform-modules: kubernetes-cluster](https://github.com/guhasourav1990-art/terraform-modules/tree/main/modules/aws/kubernetes-cluster), [infra-live](https://github.com/guhasourav1990-art/infra-live) | Module ran in CI with mocked tests |
 | List 6, project 6: Progressive delivery | [argocd-platform](https://github.com/guhasourav1990-art/argocd-platform) (Argo Rollouts add-on), [gitops-apps](https://github.com/guhasourav1990-art/gitops-apps) | Rendered and scanned in CI; not run on a live cluster |
 | List 6, project 7: Distributed rate limiter | [system-design: design 02](https://github.com/guhasourav1990-art/system-design/blob/main/02-rate-limiter.md) | Designed |
-| List 7, project 1: LLM gateway | [system-design: design 03](https://github.com/guhasourav1990-art/system-design/blob/main/03-llm-inference-gateway.md), [ai-infra-projects](https://github.com/guhasourav1990-art/ai-infra-projects) | Designed |
+| List 7, project 1: LLM gateway | [ai-infra-projects: gateway](https://github.com/guhasourav1990-art/ai-infra-projects/tree/main/gateway), designed in [system-design: design 03](https://github.com/guhasourav1990-art/system-design/blob/main/03-llm-inference-gateway.md) | Built (phases 1–6 of the guide); 19 tests ran in CI; overhead measured once |
 
 ## Honest status
 
